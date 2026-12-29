@@ -1,0 +1,16 @@
+{
+  "name": "thienan-ha-tang-giao-thong",
+  "owner": {
+    "name": "Ban Điều hành Dự án Hạ tầng giao thông"
+  },
+  "metadata": {
+    "description": "Skill theo vị trí của Ban Điều hành Dự án Hạ tầng giao thông: 8 skill nghiệp vụ và 1 skill ghi góp ý."
+  },
+  "plugins": [
+    {
+      "name": "thienan-ha-tang-giao-thong",
+      "source": "./",
+      "description": "Skill theo vị trí của Ban Điều hành Dự án Hạ tầng giao thông: 8 skill nghiệp vụ và 1 skill ghi góp ý."
+    }
+  ]
+}
